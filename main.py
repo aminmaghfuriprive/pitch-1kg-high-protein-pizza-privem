@@ -1,22 +1,13 @@
 """Entry for the make.fun bounty "Pitch the 1 kg High-Protein Pizza".
 
-Writes one short pitch (543 characters, within the 1-600 gate) to
+Writes one short pitch (410 characters, within the 1-600 gate) to
 /output/entry.txt. Python 3.13 stdlib only, deterministic: no randomness,
 no clock, no network, no input files.
 """
 
 import os
 
-PITCH = (
-    "One kilo of pizza, nearly 150 g of protein — and it still tastes like "
-    "pizza. Knead 200 g bread flour and a teaspoon of baking powder with "
-    "200 g fat-free Greek yoghurt: no yeast, no waiting, it rolls out in "
-    "five minutes. Spread 100 g tomato sauce, scatter 150 g reduced-fat "
-    "mozzarella, then 200 g sliced grilled chicken, 20 g parmesan and "
-    "120 g halved cherry tomatoes. Twelve minutes in a hot oven at "
-    "250°C and the base turns crisp, the cheese bubbles, the chicken stays "
-    "juicy. Slice it, share it — nobody at the table will believe the numbers."
-)
+PITCH = "One kilo. 164 g of protein. Still pizza. Knead 200 g bread flour and a teaspoon of baking powder with 200 g fat-free Greek yoghurt — no yeast, five minutes. Spread 100 g tomato sauce, scatter 150 g reduced-fat mozzarella, then 250 g grilled chicken, 20 g parmesan and 100 g halved cherry tomatoes. Twelve minutes at 250°C: crisp base, bubbling cheese, juicy chicken. Slice it, share it — the numbers don't lie."
 
 
 def main() -> None:
